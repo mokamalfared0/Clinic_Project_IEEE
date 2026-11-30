@@ -45,11 +45,11 @@ A console-based **Clinic Management System** built collaboratively by our team u
 
 ## 👥 Team Members
 
-- **Mohammed Kamal**
-- **Fares**
-- **Mohammed Ibrahim**
-- **Eyad**
-- **Kareem**
+1. **Mohammed Kamal** (محمد كمال)
+2. **Mohammed Ibrahim** (محمد إبراهيم)
+3. **Kareem Hussein** (كريم حسين)
+4. **Eyad Diab** (إياد دياب)
+5. **Fares** (فارس)
 
 ---
 
